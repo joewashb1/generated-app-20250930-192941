@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  :root {
+    /* Kid Playful Theme */
+    --brand-background: 39 86% 94%; /* Soft Cream */
+    --brand-text: 215 28% 17%; /* Dark Blue-Gray */
+    --brand-primary: 212 47% 51%; /* Cheerful Blue */
+    --brand-secondary: 43 96% 56%; /* Sunny Yellow */
+    --brand-accent: 0 79% 63%; /* Friendly Red */
+    --brand-dark: 222 47% 11%; /* Very Dark Blue for shadows/borders */
+    /* Core Colors */
+    --background: var(--brand-background);
+    --foreground: var(--brand-text);
+    --primary: 212 47% 51%;
+    --primary-foreground: 39 86% 94%;
+    --muted: 0 0% 96.1%;
+    --muted-foreground: 0 0% 45.1%;
+    --border: 212 47% 51%;
+    --ring: 212 47% 51%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 28% 17%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 28% 17%;
+    --secondary: 43 96% 56%;
+    --secondary-foreground: 215 28% 17%;
+    --accent: 0 79% 63%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --input: 212 47% 80%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 1rem;
+  }
+  .dark {
+    /* Dark theme can be adjusted if needed, for now, it will use the same playful theme */
+    --brand-background: 222 47% 11%;
+    --brand-text: 39 86% 94%;
+    --brand-primary: 212 47% 51%;
+    --brand-secondary: 43 96% 56%;
+    --brand-accent: 0 79% 63%;
+    --brand-dark: 0 0% 0%;
+    --background: var(--brand-background);
+    --foreground: var(--brand-text);
+    --primary: 212 47% 51%;
+    --primary-foreground: 39 86% 94%;
+    --card: 222 47% 15%;
+    --card-foreground: 39 86% 94%;
+    --border: 212 47% 51%;
+    --input: 222 47% 25%;
+  }
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    text-rendering: optimizeLegibility;
+  }
+}
